@@ -22,11 +22,12 @@ instance.model('collection', Schema2) // Will override Schema1
 
 If two schema need to share behaviors, then consider using inheritance or utilizing the validation hooks.
 
+## Creating A Schema
 There's 2.5 ways to create a schema
 
 - *note* although instance methods will be attached, they are not yet utilizable. 
 
-## 1. Extending the Schema Class
+### 1. Extending the Schema Class
 
 ```js
 import { Schema } from 'firestore-plus'
@@ -47,7 +48,7 @@ class MySchema extends Schema {
 }
 ```
 
-## 2. Using the SchemaBuilder
+### 2. Using the SchemaBuilder
 
 This is better for environments that don't support the class-extends syntax.
 
